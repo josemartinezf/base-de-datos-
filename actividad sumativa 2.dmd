@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="actividad sumativa 2" id="33C1067A-3633-7068-81B4-E6E1E5881CC9" version="3.5">
+<createdBy>frank</createdBy>
+<createdTime>2026-09-15 01:29:52 UTC</createdTime>
+<ownerDesignName>actividad sumativa 2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>33C1067A-3633-7068-81B4-E6E1E5881CC9</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="2F800458-8F2C-481D-FC92-123A4A4469F0">
+<designStoragePath>C:\retail_solari</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>
